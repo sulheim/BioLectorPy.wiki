@@ -17,6 +17,21 @@ You create an instance of the PlotResults class by specifying:
 - path to a wellmap describing the content of each well (csv-file)
 - path to folder where figures should be stored
 - delimiter of your csv file (i.e. ",", ";", or "\t")
+
+The wellmap is a csv-file with the following columns:
+
+Well |Strain |Medium | Replicate
+-----|-------|-------|----------
+A01  |E. coli|Glucose|1
+A02  |E. coli|Mannose|1
+A03  |E. coli|Alanine|1
+...
+F07  |P. aeruginosa|Alanine|2
+F08  |P. aeruginosa|Malic acid|2
+
+One can also optionally have a **Contamination** column with 1's indicating wells that are contaminated and therefore shoud be left out of the plots.
+
+A minimal example looks like this:
 ```
 fn =            "biolector_results.xlsx"
 wellmap_fn =    "wellmap.csv"
@@ -26,6 +41,9 @@ delimiter =     ","
 
 B = PlotResults(fn, wellmap_fn, fig_folder, name, delimiter = delimiter)
 ```
+### Pro version
+If your data comes from BioLectorPro you need to specify this when you create the instance, i.e.
+`B = PlotResults(fn, wellmap_fn, fig_folder, name, delimiter = delimiter, pro_version=True)`
 
 ## Plot a specific parameter for all species (called strains here)
 E.g. to plot the measured biomass (backscattering, a.u.) with gain 30 you type: 
