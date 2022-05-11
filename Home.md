@@ -32,8 +32,8 @@ E.g. to plot the measured biomass (backscattering, a.u.) with gain 30 you type:
 ```
 B.plot_all_strains_growth(param = "Biomass - 30")
 ```
-
-
+You will then get plots like the one below for each species (strain)
+<a href="P. aeruginosa growth on different carbon sources"><img src="https://user-images.githubusercontent.com/3698562/167800653-ec0328bf-8fe5-4fc8-84df-a7a90a9c9bd4.png" align="left" height="500" ></a>
 
 
 
