@@ -3,7 +3,9 @@
 
 # Installation
 It is recommended to install the package from the git repository:
-`pip install git+https://github.com/sulheim/BioLectorPy.git`. 
+
+`pip install git+https://github.com/sulheim/BioLectorPy.git` 
+
 One can also install the package from the PyPi repository, but this version can be somewhat outdated:
 `pip install biolectorpy`
 
