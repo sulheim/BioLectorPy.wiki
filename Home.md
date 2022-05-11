@@ -7,4 +7,34 @@ It is recommended to install the package from the git repository:
 One can also install the package from the PyPi repository, but this version can be somewhat outdated:
 `pip install biolectorpy`
 
+# Usage
+## Make PlotResults instance
+Import the class used to plot results from BioLector data into your python script:
+`from BioLector import PlotResults`
+
+You create an instance of the PlotResults class by specifying:
+- path to your biolector data (spreadsheet)
+- path to a wellmap describing the content of each well (csv-file)
+- path to folder where figures should be stored
+- delimiter of your csv file (i.e. ",", ";", or "\t")
+```
+fn =            "biolector_results.xlsx"
+wellmap_fn =    "wellmap.csv"
+fig_folder =    "results"
+name =          "Test BioLectorPy"
+delimiter =     ","
+
+B = PlotResults(fn, wellmap_fn, fig_folder, name, delimiter = delimiter)
+```
+
+## Plot a specific parameter for all species (called strains here)
+E.g. to plot the measured biomass (backscattering, a.u.) with gain 30 you type: 
+```
+B.plot_all_strains_growth(param = "Biomass - 30")
+```
+
+
+
+
+
 
